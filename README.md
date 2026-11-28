@@ -46,5 +46,5 @@ Solar Energy Ecommerce Site: https://solara-energy-34sy.vercel.app/
   email: <a href="mailto:onakoyamodupe0@gmail.com">onakoyamodupe0@gmail.com</a>
 </p>
 <p>whatsapp: https://wa.me/2349066291370</p>
-<p>portfolio: https://onakoya-modupe-portfolio.vercel.app/</p>
+<p>portfolio: https://modupe-onakoya-portfolio.vercel.app/</p>
 <p>linkedin: https://www.linkedin.com/in/modupe-onakoya/</p>
